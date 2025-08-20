@@ -43,7 +43,7 @@ By completing this project, you will:
 - Analyze Figma design specifications  
 - Identify color schemes & typography  
 
-### 👥 Roles and Responsibilities  
+### 👥Project Roles and Responsibilities  
 - Define team structure & responsibilities  
 - Document each role’s contribution  
 
