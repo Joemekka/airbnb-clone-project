@@ -1,5 +1,4 @@
-# airbnb-clone-project
-# 🏡 AirBnB Clone – Full-Stack Project  
+# 🏡 airbnb-clone-project
 
 ## 📌 Project Description  
 This project is a **full-stack clone of the popular accommodation booking platform AirBnB**.  
@@ -14,7 +13,7 @@ The project covers **frontend development, backend APIs, database design, and de
 ---
 
 ## 🎯 Learning Objectives  
-By completing this project, you will:  
+By completing this project, i will:  
 
 - Implement responsive **UI/UX** designs  
 - Understand how to structure a **complex web application**  
